@@ -48,12 +48,6 @@ class Arb < Formula
   depends_on "xerces-c"
   depends_on "xfig"
 
-  # OpenGL dependencies
-  depends_on "glfw"
-  depends_on "mesalib-glw"
-  depends_on "glew"
-  depends_on "freeglut"
-
   conflicts_with "arb"
 
   # Patch the ARB shell script to make sure ARB uses the same perl version at
@@ -129,7 +123,7 @@ diff --git a/GDE/SATIVA/Makefile b/GDE/SATIVA/Makefile
     # build options
     args = %W[
       ARB_64=1
-      OPENGL=1
+      OPENGL=0
       MACH=DARWIN
       DARWIN=1
       LINUX=0
