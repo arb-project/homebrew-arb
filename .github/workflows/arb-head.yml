@@ -20,8 +20,6 @@ jobs:
       run: brew install --cask xquartz
     - name: untap aws - we don't need it
       run: brew untap aws/tap || true
-    - name: untap broken HashiCorp tap
-      run: brew untap hashicorp/tap || true
     - name: add current checkout as tap
       run: |
         brew tap arb-project/arb "$GITHUB_WORKSPACE"
